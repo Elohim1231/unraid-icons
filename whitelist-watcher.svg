@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#15803d"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#4b5d58"/>
+      <stop offset="0.5" stop-color="#14221d"/>
+      <stop offset="1" stop-color="#050b08"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+  <circle cx="128" cy="122" r="84" fill="#fff" opacity="0.95"/>
+  <circle cx="128" cy="122" r="70" fill="#26302c"/>
+  <circle cx="128" cy="122" r="58" fill="url(#lens)"/>
+  <!-- riconoscimento facciale: volto + angoli di scansione -->
+  <g fill="none" stroke="#86efac" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98 100 V92 a4 4 0 0 1 4 -4 H110"/>
+    <path d="M158 100 V92 a4 4 0 0 0 -4 -4 H146"/>
+    <path d="M98 144 V152 a4 4 0 0 0 4 4 H110"/>
+    <path d="M158 144 V152 a4 4 0 0 1 -4 4 H146"/>
+  </g>
+  <circle cx="128" cy="112" r="13" fill="#bbf7d0"/>
+  <path d="M104 148 a24 22 0 0 1 48 0 Z" fill="#bbf7d0"/>
+  <!-- LED -->
+  <circle cx="204" cy="52" r="9" fill="#22c55e" stroke="#fff" stroke-width="3"/>
+  <!-- badge lucchetto aperto -->
+  <rect x="88" y="196" width="80" height="44" rx="22" fill="#fff"/>
+  <rect x="115" y="214" width="26" height="20" rx="4" fill="#15803d"/>
+  <path d="M120 214 V210 a8 8 0 0 1 16 0 V206" fill="none" stroke="#15803d" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="128" cy="224" r="3" fill="#fff"/>
+</svg>
